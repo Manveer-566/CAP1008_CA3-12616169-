@@ -1,0 +1,19 @@
+int findNumbers(int* arr, int size) {
+    int count = 0;
+    
+    for (int idx = 0; idx < size; idx++) {
+        int val = arr[idx];
+        int digitCount = 0;
+        
+        while (val > 0) {
+            val = val / 10;
+            digitCount = digitCount + 1;
+        }
+        
+        if (digitCount % 2 == 0) {
+            count = count + 1;
+        }
+    }
+    
+    return count;
+}
